@@ -49,20 +49,7 @@ to work (those require a proper origin):
 ```bash
 python3 -m http.server 8000
 # then visit http://localhost:8000
-```
 
-## Notes on Brightness
-
-A web page **cannot** directly control the hardware screen brightness — that's a
-native-OS API (`UIScreen.brightness` on iOS). This clone gets as close as the web
-platform allows:
-
-1. **Wake Lock API** keeps the screen from auto-dimming while the pass is open
-2. **Fullscreen API** hides the browser chrome for maximum screen real estate
-3. **CSS `filter: brightness(1.08)`** slightly boosts perceived brightness
-
-For true 100% hardware brightness like the real CT Transit app, the page would need
-to be wrapped in a native shell (Capacitor, React Native, or a native iOS build).
 
 ## Built With
 
