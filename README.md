@@ -1,11 +1,11 @@
 # CT Transit Pass 
-A single-page web clone of the CT Transit mobile pass, built for a class project.
+Just for portfolio purposes. A single-page web clone of the CT Transit mobile pass, built for a class project.
 Demonstrates a live, animated transit ticket UI that runs entirely in the browser —
 no build step, no server, no dependencies.
 
 ## Live Demo
 
-**[Open on your phone →](https://jaimin001607.github.io/CT-transit/)**
+**[Open on your phone →](https://kadesmode.github.io/CT-transit/)**
 
 Works in mobile Safari, Chrome, and any modern browser.
 
