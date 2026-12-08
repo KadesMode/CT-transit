@@ -14,7 +14,7 @@ Works in mobile Safari, Chrome, and any modern browser.
 - **Passes list** — tap a pass to activate it
 - **Bottom-sheet reveal** — the active pass slides up over a dimmed list
 - **Live ticking clock** — proves the ticket is not a screenshot
-- **Pulsing pink ring** — outer disc grows and shrinks continuously around the logo,
+- **Pulsing yellow ring** — outer disc grows and shrinks continuously around the logo,
   timing and geometry measured directly from the real CT Transit app
 - **Dynamic expiration** — a 31-day pass computed as "today + 31 days" at page load,
   so the date is always fresh
